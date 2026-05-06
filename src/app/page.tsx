@@ -93,6 +93,7 @@ export default function LandingPage() {
       showRating={true}
       animationType="blur-reveal"
       title="Wat onze klanten zeggen"
+      description="Bekijk wat onze klanten over ons zeggen."
       textboxLayout="split"
       useInvertedBackground={false}
     />
@@ -116,6 +117,8 @@ export default function LandingPage() {
       <SocialProofOne
       names={["Fashion House A", "Couture Lab", "Design Pro", "Luxury Wear", "Tailor Union", "Style Hub", "Elite Fabrics"]}
       title="Vertrouwd door"
+      description="Onze partners en klanten"
+      textboxLayout="default"
       useInvertedBackground={false}
     />
   </div>
