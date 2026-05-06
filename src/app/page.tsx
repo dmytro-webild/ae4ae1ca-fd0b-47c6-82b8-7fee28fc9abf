@@ -75,7 +75,7 @@ export default function LandingPage() {
           href: "https://wa.me/32465153251",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/industrial-mannequin-drawings_482257-85237.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/industrial-mannequin-drawings_482257-85237.jpg?_wi=1"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -140,7 +140,7 @@ export default function LandingPage() {
           title: "Tevreden klanten",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/tailor-sewing-blue-suit_329181-13646.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/tailor-sewing-blue-suit_329181-13646.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -200,7 +200,7 @@ export default function LandingPage() {
           quote: "Zeer tevreden over de retouche van mijn trouwjurk. Vakmanschap ten top!",
           tag: "Bridal",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-woman-white-jacket-leaning-fence-street-she-is-smiling-side_197531-1118.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/industrial-mannequin-drawings_482257-85237.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/industrial-mannequin-drawings_482257-85237.jpg?_wi=2",
           imageAlt: "elegant woman smiling fashion",
         },
         {
@@ -211,7 +211,7 @@ export default function LandingPage() {
           quote: "Mijn maatpak zit nu perfect dankzij Dahman. Absolute aanrader.",
           tag: "Suits",
           avatarSrc: "http://img.b2bpic.net/free-photo/side-view-man-choosing-jacket-shop_171337-18967.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/tailor-sewing-blue-suit_329181-13646.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tailor-sewing-blue-suit_329181-13646.jpg?_wi=2",
           imageAlt: "elegant woman smiling fashion",
         },
         {
