@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import { Star } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import FeatureCardTwelve from '@/components/sections/feature/FeatureCardTwelve';
@@ -11,6 +12,7 @@ import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaA
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
+import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
 
 export default function LandingPage() {
   return (
@@ -32,6 +34,7 @@ export default function LandingPage() {
       navItems={[
         { name: "Over", id: "#about" },
         { name: "Werk", id: "#work" },
+        { name: "Reviews", id: "#reviews" },
         { name: "Contact", id: "#contact" },
       ]}
       brandName="DAHMAN"
@@ -81,6 +84,22 @@ export default function LandingPage() {
       ]}
       title="Onze Specialisaties"
       description="Wij bieden een breed scala aan diensten om uw kleding perfect te laten zitten."
+    />
+  </div>
+
+  <div id="reviews" data-section="reviews">
+    <TestimonialCardOne
+      title="Google Reviews"
+      description="Wat onze klanten zeggen over onze diensten"
+      animationType="slide-up"
+      gridVariant="three-columns-all-equal-width"
+      textboxLayout="default"
+      useInvertedBackground={false}
+      testimonials={[
+        { id: "r1", name: "Jan V.", role: "Klant", company: "Google Review", rating: 5, imageSrc: "" },
+        { id: "r2", name: "Els D.", role: "Klant", company: "Google Review", rating: 5, imageSrc: "" },
+        { id: "r3", name: "Pieter M.", role: "Klant", company: "Google Review", rating: 5, imageSrc: "" },
+      ]}
     />
   </div>
 
