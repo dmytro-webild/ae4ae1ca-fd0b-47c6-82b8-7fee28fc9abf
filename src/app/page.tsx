@@ -61,8 +61,8 @@ export default function LandingPage() {
       title="Over Dahman"
       description="Dahman Haute Couture staat voor precisie, stijl en vakmanschap. Elk kledingstuk wordt met zorg aangepast zodat het perfect aansluit op jouw lichaam en uitstraling."
       metrics={[
-        { value: "15+", title: "Jaar ervaring" },
-        { value: "500+", title: "Tevreden klanten" },
+        { value: "+35", title: "Jaar ervaring" },
+        { value: "1000+", title: "Tevreden klanten" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/tailor-sewing-blue-suit_329181-13646.jpg?_wi=1"
       mediaAnimation="slide-up"
@@ -116,7 +116,7 @@ export default function LandingPage() {
   <div id="social" data-section="social">
       <SocialProofOne
       names={["Fashion House A", "Couture Lab", "Design Pro", "Luxury Wear", "Tailor Union", "Style Hub", "Elite Fabrics"]}
-      title="Vertrouwd door"
+      title="B2B "
       description="Onze partners en klanten"
       textboxLayout="default"
       useInvertedBackground={false}
@@ -133,7 +133,7 @@ export default function LandingPage() {
         { name: "email", type: "email", placeholder: "Uw e-mail", required: true },
       ]}
       textarea={{ name: "message", placeholder: "Waarmee kunnen wij u helpen?", rows: 4, required: true }}
-      imageSrc="http://img.b2bpic.net/free-photo/full-shot-unknown-woman-posing_23-2149551296.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DM985TJg6Thd8WL2SqZlHe28dV/uploaded-1778359421383-kf6f7cee.jpg"
     />
   </div>
 
