@@ -50,7 +50,7 @@ export default function LandingPage() {
       ]}
       enableKpiAnimation={true}
       buttons={[{ text: "Maak afspraak", href: "https://wa.me/32465153251" }]}
-      imageSrc="http://img.b2bpic.net/free-photo/industrial-mannequin-drawings_482257-85237.jpg?_wi=1"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DM985TJg6Thd8WL2SqZlHe28dV/uploaded-1778359064653-8tkjmfwx.jpg"
       mediaAnimation="blur-reveal"
     />
   </div>
